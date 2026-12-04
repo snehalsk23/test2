@@ -1,3 +1,3 @@
 function sayHi() {
-  alert("Hi from version 2!");
+  alert("Hi from nee 2!");
 }
